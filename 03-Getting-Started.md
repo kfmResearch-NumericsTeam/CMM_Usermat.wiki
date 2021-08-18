@@ -1,1 +1,0 @@
-This Page contains a first (very simple) example using CMM-Usermat in ANSYS APDL
