@@ -1,8 +1,8 @@
-## Advances Example Nr. 1
+## Example Nr. 1
 More to come sonn...
 
-## Advances Example Nr. 2
+## Example Nr. 2
 More to come sonn...
 
-## Advances Example Nr. 3
+## Example Nr. 3
 More to come sonn...
