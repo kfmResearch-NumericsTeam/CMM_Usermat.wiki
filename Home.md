@@ -1,3 +1,3 @@
-### Welcome to the CMM-Usermat wiki, this is the best wiki ever!
+## Welcome to the CMM-Usermat wiki, this is the best wiki ever!
 
 More to come soon...
