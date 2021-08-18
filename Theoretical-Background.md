@@ -1,0 +1,1 @@
+Summary of the mechanical models used in CMM-Usermat
