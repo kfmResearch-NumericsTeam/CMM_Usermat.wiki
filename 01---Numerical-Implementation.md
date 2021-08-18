@@ -1,1 +1,0 @@
-Numerical Implementation in ANSYS APDL
