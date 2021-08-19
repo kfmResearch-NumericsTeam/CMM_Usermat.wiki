@@ -22,7 +22,7 @@ After you installed ANSYS Mechanical APDL and recived the `usermatLib.dll` you h
 01. Open the `advanced system settings` on your computer (you may need admin rights)
 02. 
 
-[<img src="https://github.com/kfmResearch-NumericsTeam/03_Coding_Induction/blob/main/01_Git/00_Figures/Pull%20request%20to%20your%20cloned%20repository.jpg">](https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/Copy%20usermat.jpg)
+[<img src="https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/Copy%20usermat.jpg">]
 
 
 
