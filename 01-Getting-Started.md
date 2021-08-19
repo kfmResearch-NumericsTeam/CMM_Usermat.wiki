@@ -19,7 +19,7 @@ After you installed ANSYS Mechanical APDL and recived the `usermatLib.dll` you h
 
 > **NOTE**: In order to allow ANSYS APDL to access User defined Materials, you must select the option `ANSYS Customization Files` during the installation of ANSYS APDL
 
-01. Open the `advanced system settings` on your computer (you may need admin rights). Then click on `Environment Variables`. [<img src="https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/advanced%20system%20setting.jpg">](https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/advanced%20system%20setting.jpg)
+01. <p>Open the `advanced system settings` on your computer (you may need admin rights). Then click on `Environment Variables`.<br>[<img src="https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/advanced%20system%20setting.jpg">](https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/advanced%20system%20setting.jpg)</p>
 02. Under `System variables` click on `new`. [<img src="https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/Environment%20Variables.jpg">](https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/Environment%20Variables.jpg)
 
 
