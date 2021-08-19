@@ -19,12 +19,13 @@ After you installed ANSYS Mechanical APDL and recived the `usermatLib.dll` you h
 
 > **NOTE**: In order to allow ANSYS APDL to access User defined Materials, you must select the option `ANSYS Customization Files` during the installation of ANSYS APDL
 
-01. Open the `advanced system settings` on your computer (you may need admin rights). Then click on `Environment Variables`.<br> <br> [<img src="https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/advanced%20system%20setting.jpg">](https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/advanced%20system%20setting.jpg)
+01. Open the `advanced system settings` on your computer (you may need admin rights). Then click on `Environment Variables`.<br> <br> 
+[<img src="https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/advanced%20system%20setting.jpg">](https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/advanced%20system%20setting.jpg)
 
-02. Under `System variables` click on `new`. [<img src="https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/Environment%20Variables.jpg">](https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/Environment%20Variables.jpg)
+02. Under `System variables` click on `new`. <br> <br> 
+[<img src="https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/Environment%20Variables.jpg">](https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/Environment%20Variables.jpg)
 
-
-
+03. Type in the name of the variable `ANS_USER_PATH` and the value of the variable is C:\Program Files\ANSYS Inc\vXXX\ansys\bin\winx64 (XXX stands for the installed version of ANSYS APDL, e.g. 192 for the version 19.2). Then confirm everything with `OK`. <br> <br>
 [<img src="https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/Environment%20Variables.jpg">](https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/Environment%20Variables.jpg)
 
 
