@@ -19,7 +19,8 @@ After you installed ANSYS Mechanical APDL and recived the `usermatLib.dll` you h
 
 > **NOTE**: In order to allow ANSYS APDL to access User defined Materials, you must select the option `ANSYS Customization Files` during the installation of ANSYS APDL
 
-01. 
+01. Open the `advanced system settings` on your computer (you may need admin rights)
+02. 
 
 
 ## Simple example
