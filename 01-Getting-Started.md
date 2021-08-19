@@ -2,7 +2,7 @@
 ## Requirements
 To work with CMM-Usermat you need the following software:
 * ANSYS Mechanical APDL (64 bit)
-* A source text editor (we recommend to use [Visual Studio Code](https://code.visualstudio.com/))
+* A source text editor (we recommend to use [Visual Studio Code](https://code.visualstudio.com/) with the [ansys-apdl-syntax highlighter](https://marketplace.visualstudio.com/items?itemName=smhrjn.ansys-apdl-syntax))
 * Matlab
 
 ## Order a License
@@ -19,7 +19,7 @@ After you installed ANSYS Mechanical APDL and recived the `usermatLib.dll` you h
 
 > **NOTE**: In order to allow ANSYS APDL to access User defined Materials, you must select the option `ANSYS Customization Files` during the installation of ANSYS APDL
 
-
+01. 
 
 
 ## Simple example
