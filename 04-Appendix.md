@@ -1,4 +1,4 @@
-## Inputparameter Usermat
+## Inputparameter CMM-Usermat
 
 
 |     | Pos. | Abbreviation| Meaning  | Units |
@@ -12,5 +12,5 @@
 
 More to come soon...
 
-## Outputparameter Usermat
+## Outputparameter CMM-Usermat
 More to come soon...
