@@ -20,11 +20,7 @@ After you installed ANSYS Mechanical APDL and recived the `usermatLib.dll` you h
 > **NOTE**: In order to allow ANSYS APDL to access User defined Materials, you must select the option `ANSYS Customization Files` during the installation of ANSYS APDL
 
 01. Open the `advanced system settings` on your computer (you may need admin rights)
-02. 
-
-[<img src="https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/Copy%20usermat.jpg">]
-
-
+02. [<img src="https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/Copy%20usermat.jpg">](https://github.com/kfmResearch-NumericsTeam/Auxilary/blob/main/Figures/CMM-Usermat/Installation%20proceedere/Copy%20usermat.jpg)
 
 ## Simple example
 More to come soon...
