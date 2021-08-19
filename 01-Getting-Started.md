@@ -6,7 +6,12 @@ To work with CMM-Usermat you need the following software:
 * Matlab
 
 ## Order a License
-1. More to come soon...
+01. Please send a mail to weber@ibk.baug.ethz.ch including the name of your computer. As soon as possible you will recive a E-Mail with a file called `usermatLib.dll`. 
+
+ 
+
+
+
 
 ## Installation
 More to come soon...
