@@ -1,7 +1,7 @@
 
 ## Requirements
 To work with CMM-Usermat you need the following software:
-* ANSYS Mechanical APDL
+* ANSYS Mechanical APDL (64 bit) with ANSYS Customization files 
 * A source text editor (we recommend to use [Visual Studio Code](https://code.visualstudio.com/))
 * Matlab
 
