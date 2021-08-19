@@ -1,8 +1,16 @@
 ## Inputparameter Usermat
 
-Pos. | Abkürzung | Bedeutung | Einheit
-1  ---  ---  --- 
-Seconds | 301 | 283 | 290 
+
+|     | Pos. | Abbreviation| Meaning  | Units |
+| :-: | :-: | :-: | :-: | :-: |
+| General: | 1 | Dimension  | 2D or 3D Analysis | [-]  |
+|          | 2 | Modell  | Mechanical model (cmm/ocf/mcft) | [-]  |
+| Geometry: | 3 | nn| numbers of layers | [-]  |
+|          | 4 | h  | Thickness of the shell | [mm]  |
+|          | 5 | co  | Concrete cover above | [mm]  |
+|          | 6 | cu  | Concrete cover below | [mm]  |
+
+More to come soon...
 
 ## Outputparameter Usermat
 More to come soon...
