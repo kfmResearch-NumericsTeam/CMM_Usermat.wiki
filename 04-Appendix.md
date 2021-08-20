@@ -1,7 +1,7 @@
 # Inputparameter CMM-Usermat
 
 
-|     | POSITION | ABBRECIATION | DESCRIPTION  | UNITS | INPUT MEANING | INPUT |
+|    | POSITION | ABBREVIATION | DESCRIPTION  | UNITS | INPUT MEANING | INPUT |
 | :- | :-: | :-: | :-: | :-: | :-: | :-: |
 | General: | 1 | Dimension  | 2D or 3D Analysis | [-]  | Plane 182 <br> Shell181  | 1 <br> 2 |
 |          | 2 | Modell  | Mechanical model (cmm/ocf/mcft) | [-]  | cmm <br> ocf <br> mcft <br> cmm_vc <br> free| 1 <br> 2 <br> 3 <br> 4 <br> 4 |
@@ -18,7 +18,7 @@
 |          | 13 | fsu4 | Ultimate strength | [N/mm2]  | | |
 |          | 14 | esu4 | Ultimate strain | [-]  | | |
 |          | 15 | esv4 | Steel strain at the beginning of hardening | [-]  | | |
-|          | 16 | Es4 | Elasticity modulus  | [N/mm2]  | | |
+|          | 16 | Es4  | Elasticity modulus  | [N/mm2]  | | |
 |          | 17 | ka4 | Parameter for cold-worked/hot-rolled steel | [-]  | | |
 |          | 18 | kb4 | Parameter for cold-worked/hot-rolled steel | [-]  | | |
 |          | 19 | kc4| Parameter for cold-worked/hot-rolled steel | [-]  | | |
@@ -79,5 +79,5 @@
 |          | 74 | k_vr| Factor vr (Pos. 73) for 3D stress states | [-]  | | |
 |          | 75 | fswy| Yield strength of the transverse reinforcement | [N/mm2]  | |  |
 
-## Outputparameter CMM-Usermat
-More to come soon...
+# Outputparameter CMM-Usermat
+More to come soon... 
