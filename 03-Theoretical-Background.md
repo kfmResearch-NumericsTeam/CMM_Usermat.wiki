@@ -2,10 +2,12 @@
 ... coming soon ...
 
 # Mechanical Models
-## Compression-Compression Models 
-## Uncracked Compression-Tension Models 
-## Uncracked Tension-Tension Models 
-## Cracked Compression-Tension Models 
-# Cracked Tension-Tension Models 
+## Stress-strain relationship for concrete
+... coming soon ...
+## Tension Chord model (TCM)
+... coming soon ...
+## Cracked Membrane Model (CMM)
+... coming soon ...
 
-## Numerical Implementation
+# Numerical Implementation
+... coming soon ...
