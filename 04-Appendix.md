@@ -1,11 +1,11 @@
 ## Inputparameter CMM-Usermat
 
 
-|     | POSition | ABBRECIATION | DESCRIPTION  | UNITS | INPUT MEANING | INPUT |
+|     | POSITION | ABBRECIATION | DESCRIPTION  | UNITS | INPUT MEANING | INPUT |
 | :- | :-: | :-: | :-: | :-: | :-: | :-: |
 | General: | 1 | Dimension  | 2D or 3D Analysis | [-]  | Plane 182 <br> Shell181  | 1 <br> 2 |
 |          | 2 | Modell  | Mechanical model (cmm/ocf/mcft) | [-]  | cmm <br> ocf <br> mcft <br> cmm_vc <br> free| 1 <br> 2 <br> 3 <br> 4 <br> 4 |
-| Geometry: | 3 | nn| Numbers of layers | [-]  | n for 2D <br> n for 3D| >5 |
+| Geometry: | 3 | nn| Numbers of layers | [-]  | n for 2D <br> n for 3D| =1 <br> >5 |
 |          | 4 | h  | Thickness of the shell | [mm]  | | | 
 |          | 5 | co  | Concrete cover above | [mm]  | | |
 |          | 6 | cu  | Concrete cover below | [mm]  | | |
@@ -23,7 +23,7 @@
 |          | 18 | kb4 | Parameter for cold-worked/hot-rolled steel | [-]  | XX | YY |
 |          | 19 | kc4| Parameter for cold-worked/hot-rolled steel | [-]  | XX | YY |
 | Reinforcement Layer 3: | 20 | Stahl3 | Stress-Strain relationship (bilinear/cold-worked/hot-rolled) | []  | bilinear <br> cold-worked <br> hot-rolled | 1 <br> 2 <br> 3|
-|          | 21 | ZM3 | Stress-Strain relationship (bilinear/bilinear_Seelhofer/...) | []  | XX | YY |
+|          | 21 | ZM3 | Stress-Strain relationship (bilinear/bilinear_Seelhofer/...) | []  | bilinear <br> bilinear Seelhofer <br> cold-worked <br> hot-rolled <br> frei| 1 <br> 2 <br> 3 <br> 4 <br> 5 |
 |          | 22 | as3 | Amount of reinforcement | [mm/1000]  | XX | YY |
 |          | 23 | dm3 | Diameters of the bars | [mm]  | XX | YY |
 |          | 24 | psi3 | Direction of the bars in relation to the x-axis  | [Grad]  | XX | YY |
@@ -36,7 +36,7 @@
 |          | 31 | kb3 | Parameter for cold-worked/hot-rolled steel | [-]  | XX | YY |
 |          | 32 | kc3| Parameter for cold-worked/hot-rolled steel | [-]  | XX | YY |
 | Reinforcement Layer 2: | 33 | Stahl2 | Stress-Strain relationship (bilinear/cold-worked/hot-rolled) | []  | bilinear <br> cold-worked <br> hot-rolled | 1 <br> 2 <br> 3|
-|          | 34 | ZM2 | Stress-Strain relationship (bilinear/bilinear_Seelhofer/...) | []  | XX | YY |
+|          | 34 | ZM2 | Stress-Strain relationship (bilinear/bilinear_Seelhofer/...) | []  | bilinear <br> bilinear Seelhofer <br> cold-worked <br> hot-rolled <br> frei| 1 <br> 2 <br> 3 <br> 4 <br> 5 |
 |          | 35 | as2 | Amount of reinforcement | [mm/1000]  | XX | YY |
 |          | 36 | dm2 | Diameters of the bars | [mm]  | XX | YY |
 |          | 37 | psi2 | Direction of the bars in relation to the x-axis  | [Grad]  | XX | YY |
@@ -49,7 +49,7 @@
 |          | 44 | kb2 | Parameter for cold-worked/hot-rolled steel | [-]  | XX | YY |
 |          | 45| kc2| Parameter for cold-worked/hot-rolled steel | [-]  | XX | YY |
 | Reinforcement Layer 1: | 46| Stahl1 | Stress-Strain relationship (bilinear/cold-worked/hot-rolled) | []  | bilinear <br> cold-worked <br> hot-rolled | 1 <br> 2 <br> 3|
-|          | 47 | ZM1 | Stress-Strain relationship (bilinear/bilinear_Seelhofer/...) | []  | XX | YY |
+|          | 47 | ZM1 | Stress-Strain relationship (bilinear/bilinear_Seelhofer/...) | []  | bilinear <br> bilinear Seelhofer <br> cold-worked <br> hot-rolled <br> frei| 1 <br> 2 <br> 3 <br> 4 <br> 5 |
 |          | 48 | as1 | Amount of reinforcement | [mm/1000]  | XX | YY |
 |          | 49 | dm1 | Diameters of the bars | [mm]  | XX | YY |
 |          | 50 | psi1 | Direction of the bars in relation to the x-axis  | [Grad]  | XX | YY |
