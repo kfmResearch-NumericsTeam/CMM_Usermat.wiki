@@ -16,18 +16,25 @@ In the following it is shown how to plot the Newton-Raphson residuals as contour
 **HIER BILD RESIDUAL FORCES EINFÜGEN**
 
 ### Source of convergence difficulties and how to fix them
-The reasion of convergence difficulties can be very complex and hard to identify. You can try to **Descrease or increase the substeps/timesteps, Increase k_riss sligthly, switch off the poission reatio or change the tolenracne criterions (not really recommended)**. But what if this is not helping? In the following are summarize some common cases where a divergence can occur and how you can fix it:
+The reasion of convergence difficulties can be very complex and hard to identify. You can try first the following things:
 
-1. **DOC Exceeded at 1st subestep:**. This is not really a convergence failure but leads also to numerical instability caused by singular matrix or an unconstrained problem. The following wwarning occurs: **BILD** The model is flawed and you forgot something. Check als BC's, loads, Materials carefully. You can also run the analysis with a simplified model. Use linear elastisch materils to get sure that nothing is wrong in the definition of the entries related to the CMM-usermat. If the linear elastic model don't run, you have most likly forgot to define our constraints. 
-2. **Smal 
-3. **Compression softening**:
-4. **Brittle stress-strain relationship**: Represent a material failure. Try Arc length Method. 
-5. **Minimum amoutn of reinforcement**: 
-6. **Plasticity**: If plasticity is present and excessive element distortion occurs, try running the model without plasticity first to determine if the material model is the cause of the problem. If the problem can be isolated to the plasticity material, check the plasticity definition.  Does it become perfectly plastic?  If so, can a plastic hinge (mechanism) form?  Is it possible that elements have such little stiffness that they can distort too much?
-  
-7. **MPC Elements**: Changed the keyoptions for the MPC elements (or other contact elements). Use keyopt(1) = 0 (rigid link-default) or 1 (rigid beam) and keyopt(2) = 0 (direct elimination method - default) or 1 (lagrange multiplier method). Check out the following [Link](https://www.mm.bme.hu/~gyebro/files/ans_help_v182/ans_elem/Hlp_E_MPC184.htmlgooglgo) for more informations about the MPC element. When it seems from the NR residuals, that the force balance could not be achieved at location where MPC are placed, a refining of the mesh near this region can solve the problem.
-8. **Element shape distortion:** With high deformation (NLGEOM), node locations are updated with deflections. The element shapes changes accordingly and the new element shape no longer is acceptable. A error message "Error in element formulation" occurs. Samller time steps often fixes this or use other keyoptions for the elements (e.g. mixed U-P formulations). You may need to improve your mesh to obtain elements with better aspect ratios.
-9. **Contact status:** The contact status changes endlessly (aka "chattering"). That means that the contact elements repetely closed and open in a endelss loop and Internal contact algorithm doesn't recognize the repetition. Ansys can just keep grinding away at it. Decrease contact stiffness could help.
+* **Descrease or increase the substeps/timesteps**
+* **Use deformatoin controll instead of load controll (if it's possible)
+* **Increase k_riss sligthly**
+* **switch off the poission reatio** 
+* **Change the tolenracne criterions (not really recommended)**. 
+
+But what if this is not helping? In the following are summarize some common cases where a divergence can occur and how you can fix it:
+
+* **DOC Exceeded at 1st subestep:**. This is not really a convergence failure but leads also to numerical instability caused by singular matrix or an unconstrained problem. The following wwarning occurs: **BILD** The model is flawed and you forgot something. Check als BC's, loads, Materials carefully. You can also run the analysis with a simplified model. Use linear elastisch materils to get sure that nothing is wrong in the definition of the entries related to the CMM-usermat. If the linear elastic model don't run, you have most likly forgot to define our constraints. 
+* **Smal 
+* **Compression softening**:
+* **Brittle stress-strain relationship**: Represent a material failure. Try Arc length Method. 
+* **Minimum amoutn of reinforcement**: 
+* **Plasticity**: If plasticity is present and excessive element distortion occurs, try running the model without plasticity first to determine if the material model is the cause of the problem. If the problem can be isolated to the plasticity material, check the plasticity definition.  Does it become perfectly plastic?  If so, can a plastic hinge (mechanism) form?  Is it possible that elements have such little stiffness that they can distort too much?
+* **MPC Elements**: Changed the keyoptions for the MPC elements (or other contact elements). Use keyopt(1) = 0 (rigid link-default) or 1 (rigid beam) and keyopt(2) = 0 (direct elimination method - default) or 1 (lagrange multiplier method). Check out the following [Link](https://www.mm.bme.hu/~gyebro/files/ans_help_v182/ans_elem/Hlp_E_MPC184.htmlgooglgo) for more informations about the MPC element. When it seems from the NR residuals, that the force balance could not be achieved at location where MPC are placed, a refining of the mesh near this region can solve the problem.
+* **Element shape distortion:** With high deformation (NLGEOM), node locations are updated with deflections. The element shapes changes accordingly and the new element shape no longer is acceptable. A error message "Error in element formulation" occurs. Samller time steps often fixes this or use other keyoptions for the elements (e.g. mixed U-P formulations). You may need to improve your mesh to obtain elements with better aspect ratios.
+* **Contact status:** The contact status changes endlessly (aka "chattering"). That means that the contact elements repetely closed and open in a endelss loop and Internal contact algorithm doesn't recognize the repetition. Ansys can just keep grinding away at it. Decrease contact stiffness could help.
 
 
 
