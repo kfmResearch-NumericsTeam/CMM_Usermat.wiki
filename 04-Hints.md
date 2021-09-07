@@ -15,10 +15,17 @@ The reasion of convergence difficulties can be very complex and hard to identify
 2. **Contact status:** The contact status changes endlessly (aka "chattering"). That means that the contact elements repetely closed and open in a endelss loop and Internal contact algorithm doesn't recognize the repetition. Ansys can just keep grinding away at it. 
 3. **Residuals Exceeds allowable**: The calculated reaction forces are not in balance with the error norm. The convergence depends on the quality of each new estimate of the stiffness matrix. An unbalanced for can occur in the mechanical model when, a a brittle stress-strain relationship for concrete (beton(ii)=3) is used or a pronounced compression softening occurs (can also happend when fc,eff is not reached!)
 
-### How to fix convergence difficulties
+### Locate the convergence difficulties
 A general option to pinpoint the location of instability, is to use the nonlinear diagnostic tool in Ansys APDL. More details about its functionality is found in [Ansyshelp webpage](https://ansyshelp.ansys.com/account/secured?returnurl=/Views/Secured/corp/v195/ans_cmd/Hlp_C_NLDIAG.html?q=residuals).
 
-In the following it is shown how to plot the Newton-Raphson residuals as contour plots to see where in the model the highest force imbalances are located. Often this is useful information to help us figure out what is going on so we can take corrective action.  First, be aware that we must turn on the Newton-Raphson residual plots prior to solving (use NLDIAG,NRRES,ON in the \solu).  That means you either have to turn them on and re-solve after a convergence failure, knowing that you’ll get the same failure again, or you need to clairvoyantly (or perhaps just prudently) turn on the residuals prior to attempting the initial solve. Why aren’t they on all the time, you ask?  Most likely because they slow things down just a bit and also require a bit more disk space than otherwise, although if the solution runs to completion no Newton-Raphson residual plots are saved.
+In the following it is shown how to plot the Newton-Raphson residuals as contour plots to see where in the model the highest force imbalances are located. Often this is useful information to help us figure out what is going on so we can take corrective action.  First, be aware that we must turn on the Newton-Raphson residual plots prior to solving (use NLDIAG,NRRES,ON in the \solu).  That means you either have to turn them on and re-solve after a convergence failure, knowing that you’ll get the same failure again, or you need to clairvoyantly (or perhaps just prudently) turn on the residuals prior to attempting the initial solve. Why aren’t they on all the time, you ask?  Most likely because they slow things down just a bit and also require a bit more disk space than otherwise, although if the solution runs to completion no Newton-Raphson residual plots are saved. After the solution has stopped, the Newton-Raphson residual plots will be available under the XXX.nrxxx file in the working directory. Use RLNSOL,NRRES,,,,FileID for a quantity plot of the residuals (it's actually the square root of the sum of the squares of the residuals in the global X, Y, and Z directions). So, the plots don’t show us direction information, but they do show where the residuals and hence the force imbalances are the largest.  Below is an example.  The region in red shows where the residuals are the highest. So, how do we use this information?  In this case we now suspect that the contact regions, especially at the corners of the smaller part, are the problematic areas.  Using this information we made two changes to the model. 
+
+### Fix the convergence difficulties 
+
+
+
+
+
 
 
 
