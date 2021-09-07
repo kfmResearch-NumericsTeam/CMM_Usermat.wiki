@@ -8,7 +8,7 @@ If you want to crosscheck the plausbilitiy of the CMM-Usermat analysis, it is of
 03. Use `ETABLE` command to fill a table of element values for further processing (e.g. ETABLE,modell,svar,1,avg - user-defined label=modell, item=svar, svar number according to the CMM-Usermat output = 1). Detailed informations about the `ETABLE` command you will find [here]https://www.mm.bme.hu/~gyebro/files/ans_help_v182/ans_cmd/Hlp_C_ETABLE.html).
 4. To display or to print the element table items use the `PLETAB` and `PRETAB`, respectively (e.g. PLETAB,modell,avg or PRETAB,modell,avg)
 
-(Attention: A contour plot is normaly not suitable to display discontinuous variables!)
+> **NOTE**: The ETABLE command stores values (avg, min or max) extract from the nodal. Therefore the representation of discontinuous variables is not suitable. 
 
 
 ## Convergence Difficulties
