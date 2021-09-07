@@ -1,4 +1,12 @@
-The following section summarize some practial tips if you struggle with the CMM-Usermat.
+The following section summarize some practial tips if you work with the CMM-Usermat.
+
+## Display Results from the CMM-Usermat in ANSYS (instead of export it to matlab)
+If you want crosscheck your results and check the plausibility, it is often usful to do this directly in ANSYS. To plot the results you can use the commands ETABLE and PRETAB or PLETAB. For example
+set,10,1
+layer,1
+ETABLE,modell,svar,1,avg
+PLETAB,modell,avg
+
 
 ## Convergence Difficulties
 
