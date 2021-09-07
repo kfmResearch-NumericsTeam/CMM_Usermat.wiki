@@ -1,7 +1,10 @@
 The following section summarize some practial tips if you work with the CMM-Usermat.
 
-## Display Results from the CMM-Usermat in ANSYS (instead of export it to matlab)
-If you want crosscheck your results and check the plausibility, it is often usful to do this directly in ANSYS. To plot the results you can use the commands ETABLE and PRETAB or PLETAB. For example
+## Display Results in ANSYS
+If you want to crosscheck the plausbilitiy of the CMM-Usermat analysis, it is often require to have a look at the corresponding results (svar). You can do this by import the results in Matlab or (much faster) by plot the results in the Ansys GUI. 
+
+
+usful to do this directly in ANSYS. To plot the results you can use the commands ETABLE and PRETAB or PLETAB. For example
 1. Define load/time step for which you want the results (e.g. set,10,1)
 2. Define the layer (e.g. layer,1)
 3. Use Etable to summarize the svar values (e.g. ETABLE,modell,svar,1,avg - you will find [here]https://www.mm.bme.hu/~gyebro/files/ans_help_v182/ans_cmd/Hlp_C_ETABLE.html) more details informatoin about the etable command
