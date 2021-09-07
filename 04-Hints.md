@@ -4,7 +4,7 @@ The following section summarize some practial tips if you struggle with the CMM-
 
 ## Convergence Problems
 * Descrease or increase the substeps/timesteps
-* Change k_riss sligthly
+* Increase k_riss sligthly
 * Change the tolerance criterions (not recommended)
 * Use the linesearch or archlength solver (instead of the Newton-Raphson solver)
 * Switch of the poisson ratio
