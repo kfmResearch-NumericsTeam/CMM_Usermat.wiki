@@ -16,7 +16,7 @@ In the following it is shown how to plot the Newton-Raphson residuals as contour
 **HIER BILD RESIDUAL FORCES EINFÜGEN**
 
 ### Source of convergence difficulties and how to fix them
-The reasion of convergence difficulties can be very complex and hard to identify. You can try to Descrease or increase the substeps/timesteps, Increase k_riss sligthly, switch off the poission reatio or change the tolenracne criterions (not really recommended). But what if this is not helping? In the following are summarize some common cases where a divergence can occur and how you can fix it:
+The reasion of convergence difficulties can be very complex and hard to identify. You can try to **Descrease or increase the substeps/timesteps, Increase k_riss sligthly, switch off the poission reatio or change the tolenracne criterions (not really recommended)**. But what if this is not helping? In the following are summarize some common cases where a divergence can occur and how you can fix it:
 
 1. **DOC Exceeded at 1st subestep:**. This is not really a convergence failure but leads also to numerical instability caused by singular matrix or an unconstrained problem. The following wwarning occurs: **BILD** The model is flawed and you forgot something. Check als BC's, loads, Materials carefully. You can also run the analysis with a simplified model. Use linear elastisch materils to get sure that nothing is wrong in the definition of the entries related to the CMM-usermat. If the linear elastic model don't run, you have most likly forgot to define our constraints. 
 2. **Smal 
