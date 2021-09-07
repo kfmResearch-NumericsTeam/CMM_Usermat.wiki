@@ -7,6 +7,8 @@ layer,1
 ETABLE,modell,svar,1,avg
 PLETAB,modell,avg
 
+(Attention: A contour plot is normaly not suitable to display discontinuous variables!)
+
 
 ## Convergence Difficulties
 
