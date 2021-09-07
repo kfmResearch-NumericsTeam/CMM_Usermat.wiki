@@ -11,7 +11,7 @@ Now what? Why we have divergence? How can we identify where the problem is?
 ### Source of convergence difficulties
 The reasion of convergence difficulties can be very complex and hard to identify. Usually there are three types of non-convergence:
 
-1. Element shape distortion: With high deformation (NLGEOM), node locations are updated with deflections. The element shapes changes accordingly and the new element shape no longer is acceptable. 
+1. **Element shape distortion:** With high deformation (NLGEOM), node locations are updated with deflections. The element shapes changes accordingly and the new element shape no longer is acceptable. 
 
 2. Contact status
 3. Residuals Exceeds allowable
