@@ -5,7 +5,8 @@ The following section summarize some practial tips if you struggle with the CMM-
 ## Why Convergence Problems occurs
 From the mechanical point of view a divergence of the calculation occurs if
 * a brittle stress-strain relationship for concrete (if beton(ii) = 3) is used or
-* 
+* or a pronounced compressoin softening occurs (fc,eff must not be reached!)
+
 in the case of a non-linear analysis, there may be other reasons for divergence
 * 
 
