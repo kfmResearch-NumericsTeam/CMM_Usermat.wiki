@@ -6,7 +6,7 @@ Unable to converge.  Convergence Failure.  Failure to Converge.  Never nice word
 
 If you’ve encountered convergence failures while running nonlinear structural analyses in ANSYS Workbench Mechanical, this two part series is for you.  What is a convergence failure?  In a nutshell it means that there is too much imbalance in the system.  The calculated reaction forces do not match the applied loads and even though the program tries hard to make changes to overcome the imbalances, it hasn’t been able to do so and stops.  If we look at the Force residuals under Solution Information, we will see that the solver has been unable to get the force convergence residual, or imbalance force, to drop below the current criterion. The solver is out of options to keep trying, the solution stops and we get an error message.
 
-Now what? Why we have divergence? How can we identify where the problem is?
+Now what? Why we have divergence? How can we identify where the problem is? First of all releax... There is a physical or numerical reason for our problem and you will fix it. But do not randomly change settings.
 
 ### Locate the convergence difficulties
 A general option to pinpoint the location of instability, is to use the nonlinear diagnostic tool in Ansys APDL. More details about its functionality is found in [Ansyshelp webpage](https://ansyshelp.ansys.com/account/secured?returnurl=/Views/Secured/corp/v195/ans_cmd/Hlp_C_NLDIAG.html?q=residuals) or in this nice [presentation](https://de.scribd.com/presentation/381181482/AWS90-Structural-Nonlin-Ch04-Diagnostics) from Amine Bou (although is refered to Ansys workbenach).
@@ -23,8 +23,12 @@ The reasion of convergence difficulties can be very complex and hard to identify
 3. **Compression softening**:
 4. **Brittle stress-strain relationship**: Represent a material failure. Try Arc length Method. 
 5. **Minimum amoutn of reinforcement**: 
-6. **MPC Elements**: Changed the keyoptions for the MPC elements (or other contact elements). Use keyopt(1) = 0 (rigid link-default) or 1 (rigid beam) and keyopt(2) = 0 (direct elimination method - default) or 1 (lagrange multiplier method). Check out the following [Link](https://www.mm.bme.hu/~gyebro/files/ans_help_v182/ans_elem/Hlp_E_MPC184.htmlgooglgo) for more informations about the MPC element. 
-7. **Element shape distortion:** With high deformation (NLGEOM), node locations are updated with deflections. The element shapes changes accordingly and the new element shape no longer is acceptable. A error message "Error in element formulation" occurs. Samller time steps often fixes this or use other keyoptions for the elements (e.g. mixed U-P formulations). You may need to improve your mesh to obtain elements with better aspect ratios.
-8. **Contact status:** The contact status changes endlessly (aka "chattering"). That means that the contact elements repetely closed and open in a endelss loop and Internal contact algorithm doesn't recognize the repetition. Ansys can just keep grinding away at it. Decrease contact stiffness could help.
+6. **Plasticity**: If plasticity is present and excessive element distortion occurs, try running the model without plasticity first to determine if the material model is the cause of the problem. If the problem can be isolated to the plasticity material, check the plasticity definition.  Does it become perfectly plastic?  If so, can a plastic hinge (mechanism) form?  Is it possible that elements have such little stiffness that they can distort too much?
+  
+7. **MPC Elements**: Changed the keyoptions for the MPC elements (or other contact elements). Use keyopt(1) = 0 (rigid link-default) or 1 (rigid beam) and keyopt(2) = 0 (direct elimination method - default) or 1 (lagrange multiplier method). Check out the following [Link](https://www.mm.bme.hu/~gyebro/files/ans_help_v182/ans_elem/Hlp_E_MPC184.htmlgooglgo) for more informations about the MPC element. When it seems from the NR residuals, that the force balance could not be achieved at location where MPC are placed, a refining of the mesh near this region can solve the problem.
+8. **Element shape distortion:** With high deformation (NLGEOM), node locations are updated with deflections. The element shapes changes accordingly and the new element shape no longer is acceptable. A error message "Error in element formulation" occurs. Samller time steps often fixes this or use other keyoptions for the elements (e.g. mixed U-P formulations). You may need to improve your mesh to obtain elements with better aspect ratios.
+9. **Contact status:** The contact status changes endlessly (aka "chattering"). That means that the contact elements repetely closed and open in a endelss loop and Internal contact algorithm doesn't recognize the repetition. Ansys can just keep grinding away at it. Decrease contact stiffness could help.
+
+
 
 
