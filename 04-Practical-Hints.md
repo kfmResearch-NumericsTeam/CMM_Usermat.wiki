@@ -1,14 +1,12 @@
 The following section summarize some practial tips if you work with the CMM-Usermat.
 
 ## Display Results in ANSYS
-If you want to crosscheck the plausbilitiy of the CMM-Usermat analysis, it is often require to have a look at the corresponding results (svar). You can do this by import the results in Matlab or (much faster) by plot the results in the Ansys GUI. 
+If you want to crosscheck the plausbilitiy of the CMM-Usermat analysis, it is often require to have a look at the corresponding results (svar). You can do this by import the results in Matlab or (much faster) by plot the results in the Ansys GUI. Use the following commands:
 
-
-usful to do this directly in ANSYS. To plot the results you can use the commands ETABLE and PRETAB or PLETAB. For example
-1. Define load/time step for which you want the results (e.g. set,10,1)
-2. Define the layer (e.g. layer,1)
-3. Use Etable to summarize the svar values (e.g. ETABLE,modell,svar,1,avg - you will find [here]https://www.mm.bme.hu/~gyebro/files/ans_help_v182/ans_cmd/Hlp_C_ETABLE.html) more details informatoin about the etable command
-4. Use PLETAB or PRETAB Command to display or to list the values from Etable (e.g. PLETAB,modell,avg or PRETAB,modell,avg)
+01. Use the `SET` command to define the data set to be read from the results file time/substep (e.g. SET,10,1 - timestep=10, substep=1).
+02. Use the `LAYER` command to specifies the element layer for wich data are to be processed (e.g. LAYER,1 - layer number to process=1).
+03. Use `ETABLE` command to fill a table of element values for further processing (e.g. ETABLE,modell,svar,1,avg - user-defined label=modell, item=svar, svar number according to the CMM-Usermat output = 1). Detailed informations about the `ETABLE` command you will find [here]https://www.mm.bme.hu/~gyebro/files/ans_help_v182/ans_cmd/Hlp_C_ETABLE.html).
+4. To display or to print the element table items use the `PLETAB` and `PRETAB`, respectively (e.g. PLETAB,modell,avg or PRETAB,modell,avg)
 
 (Attention: A contour plot is normaly not suitable to display discontinuous variables!)
 
