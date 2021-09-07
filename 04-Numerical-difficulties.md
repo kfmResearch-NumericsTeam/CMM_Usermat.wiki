@@ -27,8 +27,7 @@ The reasion of convergence difficulties can be very complex and hard to identify
 But what if this is not helping? In the following are summarize some common cases where a divergence can occur and how you can fix it:
 
 * **DOC Exceeded at 1st subestep:**. This is not really a convergence failure but leads also to numerical instability caused by singular matrix or an unconstrained problem. The following wwarning occurs: **BILD** The model is flawed and you forgot something. Check als BC's, loads, Materials carefully. You can also run the analysis with a simplified model. Use linear elastisch materils to get sure that nothing is wrong in the definition of the entries related to the CMM-usermat. If the linear elastic model don't run, you have most likly forgot to define our constraints. 
-* **Smal 
-* **Compression softening**:
+* **Compression softening**: It helps to have a look at the principal strains in the grafical output in ANSYS
 * **Brittle stress-strain relationship**: Represent a material failure. Try Arc length Method. 
 * **Minimum amoutn of reinforcement**: 
 * **Plasticity**: If plasticity is present and excessive element distortion occurs, try running the model without plasticity first to determine if the material model is the cause of the problem. If the problem can be isolated to the plasticity material, check the plasticity definition.  Does it become perfectly plastic?  If so, can a plastic hinge (mechanism) form?  Is it possible that elements have such little stiffness that they can distort too much?
