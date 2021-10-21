@@ -31,7 +31,7 @@ After you installed ANSYS Mechanical APDL and recived the `usermatLib.dll` you h
 04. Copy the `usermatLib.dll` in the folder C:\Program Files\ANSYS Inc\vXXX\ansys\bin\winx64 on your computer. The configuration is now complete.
 
 ## Example
-More to come soon...
+More to come soon ...
 
 
 
